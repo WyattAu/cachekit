@@ -1,0 +1,14 @@
+# cachekit
+
+> Unified caching for Rust: in-memory (moka) and Redis backends with TTL, stale-while-revalidate, and eviction listeners. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [cache-pal](https://docs.rs/cache-pal): v0.5.0, Unified caching for Rust: in-memory (moka) and Redis backends with TTL, stale-while-revalidate, and eviction listeners
+
+## Docs
+
+- [cachekit site](https://cachekit.wyattau.com/)
+- [Source](https://github.com/WyattAu/cachekit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
