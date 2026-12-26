@@ -1,0 +1,282 @@
+{
+  "data": {
+    "collected_at": "2026-12-26T21:07:47Z",
+    "commit": "a55101b",
+    "families": {
+      "bench": {
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/cachekit/target/criterion",
+          "source": "target/criterion (existing bench output)",
+          "status": "no-benches"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.bench",
+        "updated_at": "2026-12-26T21:07:46Z",
+        "ver": 1
+      },
+      "cargo": {
+        "data": {
+          "crate": "cache-pal",
+          "downloads": 786,
+          "downloads_recent": 699,
+          "source": "https://crates.io/crates/cache-pal",
+          "status": "ok",
+          "version_local": "0.5.0",
+          "version_published": "0.5.0",
+          "workspace_crates": 1
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.cargo",
+        "updated_at": "2026-12-26T21:07:42Z",
+        "ver": 1
+      },
+      "ci": {
+        "data": {
+          "last_failure": {
+            "at": "2026-12-25T07:37:21Z",
+            "workflow": "CI"
+          },
+          "pass_rate": 0.618,
+          "repo": "WyattAu/cachekit",
+          "runs_completed": 34,
+          "runs_success": 21,
+          "source": "https://github.com/WyattAu/cachekit/actions",
+          "status": "ok",
+          "window_days": 30
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.ci",
+        "updated_at": "2026-12-26T21:07:44Z",
+        "ver": 1
+      },
+      "code": {
+        "data": {
+          "edition": "2024",
+          "features": 6,
+          "files": 13,
+          "lines": 2657,
+          "msrv": "1.85",
+          "source": "source scan + Cargo.toml",
+          "status": "ok",
+          "unsafe_blocks": 1,
+          "unwrap_expect": 231
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.code",
+        "updated_at": "2026-12-26T21:07:45Z",
+        "ver": 1
+      },
+      "competitors": {
+        "data": {
+          "rows": [
+            {
+              "crate": "cachekit",
+              "direct_deps": 5,
+              "downloads": 2510,
+              "github": "WyattAu/cachekit",
+              "license": "MIT",
+              "msrv": "n/a",
+              "no_std_support": false,
+              "open_issues": 5,
+              "stars": 0,
+              "version": "0.8.0",
+              "wasm_support": false
+            }
+          ],
+          "set": [],
+          "source": "crates.io API + GitHub API + raw manifests",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.competitors",
+        "updated_at": "2026-12-26T21:07:46Z",
+        "ver": 1
+      },
+      "docs": {
+        "data": {
+          "by_kind": {},
+          "by_status": {},
+          "registered": 0,
+          "source": "front matter scan (doc-format v1)",
+          "status": "ok",
+          "unregistered": 7
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.docs",
+        "updated_at": "2026-12-26T21:07:46Z",
+        "ver": 1
+      },
+      "git": {
+        "data": {
+          "commits_90d": 19,
+          "contributors": 2,
+          "last_commit_age_days": 2,
+          "source": "git log/shortlog/tag",
+          "status": "ok",
+          "tags": 2
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.git",
+        "updated_at": "2026-12-26T21:07:46Z",
+        "ver": 1
+      },
+      "graph": {
+        "data": {
+          "deps_direct": 14,
+          "duplicate_crates": 6,
+          "duplicates": [
+            {
+              "crate": "getrandom",
+              "versions": 2
+            },
+            {
+              "crate": "itertools",
+              "versions": 2
+            },
+            {
+              "crate": "r-efi",
+              "versions": 2
+            },
+            {
+              "crate": "socket2",
+              "versions": 2
+            },
+            {
+              "crate": "syn",
+              "versions": 2
+            },
+            {
+              "crate": "windows-sys",
+              "versions": 2
+            }
+          ],
+          "lock_packages": 191,
+          "source": "Cargo.lock",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.graph",
+        "updated_at": "2026-12-26T21:07:46Z",
+        "ver": 1
+      },
+      "platform": {
+        "data": {
+          "async_runtime": "tokio/async",
+          "ci_os_runners": 1,
+          "crate_type": [
+            "lib"
+          ],
+          "edition": "2024",
+          "msrv": "1.85",
+          "no_std": false,
+          "source": "Cargo.toml + source scan + CI config",
+          "status": "ok",
+          "wasm_ci_tested": false
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.platform",
+        "updated_at": "2026-12-26T21:07:45Z",
+        "ver": 1
+      },
+      "security": {
+        "data": {
+          "advisories": [
+            {
+              "id": "RUSTSEC-2026-0459",
+              "package": "libsqlite3-sys",
+              "title": "`libsqlite3-sys` via C SQLite CVE-2026-119375"
+            },
+            {
+              "id": "RUSTSEC-2026-0649",
+              "package": "serde_json",
+              "title": "Deserializing RawValue from Map skips JSON validation"
+            },
+            {
+              "id": "RUSTSEC-2026-0650",
+              "package": "serde_json",
+              "title": "Parsing Value from untrusted input can overflow stack"
+            },
+            {
+              "id": "RUSTSEC-2026-0659",
+              "package": "serde_json",
+              "title": "Deserialization of `bool` in a map key can produce non-UTF-8 error message"
+            },
+            {
+              "id": "RUSTSEC-2026-0592",
+              "package": "url",
+              "title": "Stack overflow in `Url::origin()` on nested `blob:` URLs"
+            }
+          ],
+          "advisories_open": 5,
+          "source": "cargo audit (cachekit)",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.security",
+        "updated_at": "2026-12-26T21:07:45Z",
+        "ver": 1
+      },
+      "size": {
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/cachekit/target/release",
+          "status": "not-built"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.size",
+        "updated_at": "2026-12-26T21:07:46Z",
+        "ver": 1
+      }
+    },
+    "history": {},
+    "metrics": [
+      {
+        "label": "measured",
+        "name": "cargo.version.published",
+        "source": "https://crates.io/crates/cache-pal",
+        "unit": "text",
+        "value": "0.5.0"
+      },
+      {
+        "label": "measured",
+        "name": "cargo.downloads",
+        "source": "https://crates.io/crates/cache-pal",
+        "unit": "count",
+        "value": 786
+      },
+      {
+        "label": "measured",
+        "name": "workspace.crate_count",
+        "source": "cargo metadata",
+        "unit": "count",
+        "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "ci.pass_rate.30d",
+        "source": "https://github.com/WyattAu/cachekit/actions",
+        "unit": "ratio",
+        "value": 0.618
+      },
+      {
+        "label": "measured",
+        "name": "ci.runs_completed.30d",
+        "source": "https://github.com/WyattAu/cachekit/actions",
+        "unit": "count",
+        "value": 34
+      },
+      {
+        "label": "measured",
+        "name": "security.advisories.open",
+        "source": "cargo audit",
+        "unit": "count",
+        "value": 5
+      }
+    ],
+    "repo": "cachekit",
+    "repo_slug": "WyattAu/cachekit"
+  },
+  "fmt": "estate.data",
+  "kind": "estate.metrics.snapshot",
+  "updated_at": "2026-12-26T21:07:47Z",
+  "ver": 1
+}
