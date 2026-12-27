@@ -6,6 +6,5 @@
 - [Cargo.toml](Cargo.toml)
 - [REQUIREMENTS.md](REQUIREMENTS.md)
 - [SECURITY.md](SECURITY.md)
-- [SPEC.md](SPEC.md)
 - [THREAT-MODEL.md](THREAT-MODEL.md)
 - [src](src/)
