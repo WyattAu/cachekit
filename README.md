@@ -12,7 +12,7 @@ Unified caching for Rust; in-memory (moka) and Redis backends with TTL, stale-wh
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.5.0</td><td></td></tr>
-<tr><td>downloads</td><td>832</td><td><sub>↑</sub></td></tr>
+<tr><td>downloads</td><td>834</td><td><sub>↑</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
 <tr><td>ci.pass_rate.30d</td><td>61.2 %</td><td><sub>↓</sub></td></tr>
 <tr><td>ci.runs_completed.30d</td><td>49</td><td><sub>↑</sub></td></tr>

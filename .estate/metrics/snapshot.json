@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-30T05:07:18Z",
-    "commit": "5229b3c",
+    "collected_at": "2026-12-30T18:50:09Z",
+    "commit": "7b4d799",
     "families": {
       "bench": {
         "data": {
@@ -11,14 +11,14 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-30T05:07:12Z",
+        "updated_at": "2026-12-30T18:50:05Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "cache-pal",
-          "downloads": 832,
-          "downloads_recent": 745,
+          "downloads": 834,
+          "downloads_recent": 747,
           "source": "https://crates.io/crates/cache-pal",
           "status": "ok",
           "version_local": "0.5.0",
@@ -27,7 +27,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-30T05:07:06Z",
+        "updated_at": "2026-12-30T18:50:01Z",
         "ver": 1
       },
       "ci": {
@@ -46,7 +46,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-30T05:07:08Z",
+        "updated_at": "2026-12-30T18:50:02Z",
         "ver": 1
       },
       "code": {
@@ -63,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-30T05:07:11Z",
+        "updated_at": "2026-12-30T18:50:04Z",
         "ver": 1
       },
       "competitors": {
@@ -89,7 +89,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-30T05:07:12Z",
+        "updated_at": "2026-12-30T18:50:05Z",
         "ver": 1
       },
       "docs": {
@@ -103,21 +103,21 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-30T05:07:12Z",
+        "updated_at": "2026-12-30T18:50:05Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 26,
+          "commits_90d": 27,
           "contributors": 2,
-          "last_commit_age_days": 1,
+          "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
           "status": "ok",
           "tags": 2
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-30T05:07:12Z",
+        "updated_at": "2026-12-30T18:50:05Z",
         "ver": 1
       },
       "graph": {
@@ -160,7 +160,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-30T05:07:12Z",
+        "updated_at": "2026-12-30T18:50:05Z",
         "ver": 1
       },
       "platform": {
@@ -179,7 +179,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-30T05:07:11Z",
+        "updated_at": "2026-12-30T18:50:04Z",
         "ver": 1
       },
       "progress": {
@@ -195,7 +195,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-30T05:07:12Z",
+        "updated_at": "2026-12-30T18:50:06Z",
         "ver": 1
       },
       "secrets": {
@@ -207,7 +207,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-30T05:07:17Z",
+        "updated_at": "2026-12-30T18:50:08Z",
         "ver": 1
       },
       "security": {
@@ -221,7 +221,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-30T05:07:11Z",
+        "updated_at": "2026-12-30T18:50:04Z",
         "ver": 1
       },
       "size": {
@@ -231,7 +231,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-30T05:07:12Z",
+        "updated_at": "2026-12-30T18:50:05Z",
         "ver": 1
       }
     },
@@ -450,7 +450,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/cache-pal",
         "unit": "count",
-        "value": 832
+        "value": 834
       },
       {
         "label": "measured",
@@ -584,6 +584,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-30T05:07:18Z",
+  "updated_at": "2026-12-30T18:50:09Z",
   "ver": 1
 }
